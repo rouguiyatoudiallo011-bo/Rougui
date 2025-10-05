@@ -1,0 +1,111 @@
+body {
+    background-color: bisque;
+}
+
+img {
+    height: 700px;
+    width: 600PX;
+    margin-bottom: 10px;
+
+}
+img a:focus {
+     outline: none;
+}
+.moi {
+    display: flex;
+    flex-direction: row;
+    gap: 100px; 
+    padding-top: 60px;
+}
+ h1 {
+display: flex;
+justify-content: center; 
+}
+
+header
+{
+    background-color: maroon;
+    color: bisque;
+    height: 80px;
+    width: 100%;
+   
+
+}
+ul {
+      display: flex;
+    flex-direction: row;
+justify-content: center;
+gap: 100PX;
+padding : 40px;
+    font-size: large;
+}
+a {
+    color: bisque;
+}
+.nom {
+    font-size: xxx-large;
+    color: darkred;
+    font-family: Beirut;
+}
+#p {
+    font-size: x-large;
+}
+.moi2 {
+    display: flex;
+    flex-direction: row;
+    padding: 800px;
+}
+footer {
+    background-color: maroon;
+    color: bisque;
+    height: 60px;
+    width: 100%;
+    margin-bottom: 10px;
+}
+.footer2 {
+    height: 25px;
+    width: 25PX;
+    padding: 9px;
+    justify-content: center;
+
+}
+
+.footer2:hover {
+    transform: scale(1.3); transition:2s;
+}
+
+.iconei{
+    height: 25px;
+    width: 25PX;
+}
+.nous {
+    display: flex;
+    flex-direction: column;
+}
+.mainQ {
+    margin-top: 100px;
+    margin-left: 50px ;
+    font-size: xxx-large;
+    text-align: justify;
+    margin-right: 50px;
+}
+.mainp {
+    font-size: xxx-large;
+    margin-top: 80PX;
+    text-align: justify;
+    margin-left: 50px ;
+    margin-right: 50px ;
+}
+.mainl {
+    margin-top: 70px ;
+    font-size: xxx-large;
+    text-align: justify;
+    margin-left: 50PX;
+}
+.mains {
+    margin-top: 70px ;
+    font-size: xxx-large;
+    text-align: justify;
+    margin-left: 50PX;
+    margin-right: 50px;
+}
